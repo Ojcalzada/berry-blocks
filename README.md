@@ -4,8 +4,8 @@
 **An integration lab and the start of a plugin host for BerryWiki. Its first
 plugin is ProgBlocks.**
 
-berry-blocks depends on [BerryWiki](https://github.com/metadatastician/berrywiki)
-and [ProgBlocks](https://github.com/metadatastician/progblocks). Neither of them
+berry-blocks depends on [BerryWiki](https://ojcalzada.github.io)
+and [ProgBlocks](https://ojcalzada.github.io). Neither of them
 depends on berry-blocks, and neither depends on the other. If this repository
 disappeared tomorrow, both would keep working unchanged. See
 [ADR-0001](docs/decisions/ADR-0001-independence-and-pins.adoc).
